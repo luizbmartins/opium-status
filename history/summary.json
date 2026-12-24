@@ -4,19 +4,19 @@
     "url": "https://app.opium.vet/",
     "icon": "https://icons.duckduckgo.com/ip3/app.opium.vet.ico",
     "slug": "plataforma",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.66%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
-    "time": 708,
-    "timeDay": 344,
-    "timeWeek": 672,
-    "timeMonth": 674,
-    "timeYear": 708,
+    "time": 706,
+    "timeDay": 392,
+    "timeWeek": 652,
+    "timeMonth": 668,
+    "timeYear": 706,
     "dailyMinutesDown": {
-      "2026-12-24": 0
+      "2026-12-24": 5
     }
   },
   {
