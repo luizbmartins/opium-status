@@ -4,18 +4,20 @@
     "url": "https://app.opium.vet/",
     "icon": "https://icons.duckduckgo.com/ip3/app.opium.vet.ico",
     "slug": "plataforma",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 714,
-    "timeDay": 653,
-    "timeWeek": 763,
-    "timeMonth": 702,
-    "timeYear": 714,
-    "dailyMinutesDown": {}
+    "time": 708,
+    "timeDay": 344,
+    "timeWeek": 672,
+    "timeMonth": 674,
+    "timeYear": 708,
+    "dailyMinutesDown": {
+      "2026-12-24": 0
+    }
   },
   {
     "name": "API",
@@ -31,7 +33,7 @@
     "time": 480,
     "timeDay": 643,
     "timeWeek": 588,
-    "timeMonth": 492,
+    "timeMonth": 488,
     "timeYear": 480,
     "dailyMinutesDown": {}
   },
@@ -49,7 +51,7 @@
     "time": 448,
     "timeDay": 249,
     "timeWeek": 473,
-    "timeMonth": 463,
+    "timeMonth": 458,
     "timeYear": 448,
     "dailyMinutesDown": {
       "2026-09-13": 35
