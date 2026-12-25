@@ -6,18 +6,16 @@
     "slug": "plataforma",
     "status": "up",
     "uptime": "100.00%",
-    "uptimeDay": "99.66%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 706,
-    "timeDay": 392,
-    "timeWeek": 652,
-    "timeMonth": 668,
-    "timeYear": 706,
-    "dailyMinutesDown": {
-      "2026-12-24": 5
-    }
+    "time": 708,
+    "timeDay": 492,
+    "timeWeek": 687,
+    "timeMonth": 690,
+    "timeYear": 708,
+    "dailyMinutesDown": {}
   },
   {
     "name": "API",
@@ -30,11 +28,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 480,
-    "timeDay": 643,
-    "timeWeek": 588,
-    "timeMonth": 488,
-    "timeYear": 480,
+    "time": 481,
+    "timeDay": 603,
+    "timeWeek": 587,
+    "timeMonth": 501,
+    "timeYear": 481,
     "dailyMinutesDown": {}
   },
   {
@@ -48,11 +46,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
-    "time": 448,
-    "timeDay": 249,
-    "timeWeek": 473,
-    "timeMonth": 458,
-    "timeYear": 448,
+    "time": 449,
+    "timeDay": 572,
+    "timeWeek": 467,
+    "timeMonth": 469,
+    "timeYear": 449,
     "dailyMinutesDown": {
       "2026-09-13": 35
     }
